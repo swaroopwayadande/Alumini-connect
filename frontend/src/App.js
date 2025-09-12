@@ -5,7 +5,7 @@ import SignupPage from './components/SignupPage';
 import StudentDashboard from './components/StudentDashboard';
 import AlumniDashboard from './components/AlumniDashboard';
 import AdminLoginPage from './components/AdminLoginPage';
-// import AdminDashboard from './components/AdminDashboard';
+import AdminDashboard from './components/AdminDashboard';
 
 function App() {
   return (
@@ -20,7 +20,7 @@ function App() {
 
         {/* Admin routes */}
         <Route path="/admin-login" element={<AdminLoginPage />} />
-        {/* <Route path="/admin-dashboard" element={<AdminDashboard />} /> */}
+        <Route path="/admin-dashboard" element={<AdminDashboard />} />
 
         {/* Dashboard routes */}
         <Route path="/student-dashboard" element={<StudentDashboard />} />
